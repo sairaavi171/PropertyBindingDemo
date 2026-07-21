@@ -1,0 +1,45 @@
+<mvc:View
+    controllerName="com.demo.propertybinding.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="page" title="Property Binding Example">
+
+        <content>
+
+            <VBox id="vboxDetails">
+
+                <Label
+                    id="EmployeeID"
+                    text="Employee ID"/>
+
+                <Input
+                    id="txtEmpId"
+                    editable="false"
+                    value="{empdetails>/ID}"/>
+
+                <Label
+                    id="EmployeeName"
+                    text="Employee Name"/>
+
+                <Input
+                    id="txtEmpName"
+                    editable="false"
+                    value="{empdetails>/Name}"/>
+
+                <Label
+                    id="EmployeeDesc"
+                    text="Employee Description"/>
+
+                <Input
+                    id="txtEmpDesc"
+                    editable="false"
+                    value="{empdetails>/Desc}"/>
+
+            </VBox>
+
+        </content>
+
+    </Page>
+
+</mvc:View>
